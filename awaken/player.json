@@ -2,7 +2,7 @@
   "login": "HaVuHongPhuc",
   "level": 8,
   "overall": "A",
-  "overallPercentile": 0.897385120472498,
+  "overallPercentile": 0.8975938728369621,
   "layout": "default",
   "class": {
     "name": "Grand Magus",
@@ -13,15 +13,15 @@
   "stats": [
     {
       "code": "STR",
-      "value": 219,
+      "value": 221,
       "rank": "B",
-      "percentile": 0.8318563209752011
+      "percentile": 0.8333229115397182
     },
     {
       "code": "AGI",
-      "value": 58,
+      "value": 59,
       "rank": "S",
-      "percentile": 0.9675183794235953
+      "percentile": 0.9682730044977732
     },
     {
       "code": "INT",
@@ -62,49 +62,28 @@
       "from": "0",
       "to": "1",
       "at": "2026-11-22T22:24:36.919Z"
-    },
-    {
-      "kind": "achievement",
-      "subject": "yolo",
-      "from": "2",
-      "to": "3",
-      "at": "2026-11-21T22:08:34.972Z"
-    },
-    {
-      "kind": "achievement",
-      "subject": "quest-hunter",
-      "from": "0",
-      "to": "1",
-      "at": "2026-11-21T22:08:34.972Z"
-    },
-    {
-      "kind": "achievement",
-      "subject": "escape-artist",
-      "from": "0",
-      "to": "1",
-      "at": "2026-11-21T22:08:34.972Z"
     }
   ],
   "achievements": [
     {
       "id": "pull-shark",
       "tier": 2,
-      "value": 57
+      "value": 58
     },
     {
       "id": "quickdraw",
       "tier": 3,
-      "value": 50
+      "value": 51
     },
     {
       "id": "yolo",
       "tier": 3,
-      "value": 56
+      "value": 57
     },
     {
       "id": "relentless",
       "tier": 1,
-      "value": 219
+      "value": 221
     },
     {
       "id": "unbroken",
@@ -179,7 +158,7 @@
     {
       "id": "diligent",
       "tier": 1,
-      "value": 62
+      "value": 63
     },
     {
       "id": "daily-grinder",
@@ -194,7 +173,7 @@
     {
       "id": "quest-hunter",
       "tier": 1,
-      "value": 62
+      "value": 64
     },
     {
       "id": "boss-slayer",
@@ -214,6 +193,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-11-28",
+        "cleared": 2,
+        "total": 3
+      },
       {
         "date": "2026-11-27",
         "cleared": 1,
@@ -393,7 +377,7 @@
     "perfectDays": 8,
     "run": 0,
     "bestRun": 2,
-    "questsDone": 62,
+    "questsDone": 64,
     "bosses": [
       "2026-11-23",
       "2026-11-16",
@@ -414,5 +398,5 @@
       "weekend"
     ]
   },
-  "syncedAt": "2026-11-28T00:28:51.528Z"
+  "syncedAt": "2026-11-28T22:43:42.287Z"
 }
